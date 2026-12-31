@@ -22,5 +22,19 @@ window.RECORDS = [
     actualAddress: "თბილისი 6 ედ. III, კორპ. (ქართველს სანისი)",
     actualLocation: "გურამიშვილის III მ/რ",
     photo: "Bodziashvili.png"
-  }
+  },
+
+  {
+    id: "63850005721",
+    surname: "კოპალიანი",
+    firstName: "ალექსანდრე",
+    birthDate: "04.04.2005",
+    districtLabel: "ელექტრონული",
+    districtTime: "11.52",
+    address: "თაბუკაშვილის 75 ა",
+    actualAddress: "თბილისი 6 ედ. III, კორპ. (ქართველს სანისი)",
+    actualLocation: "გურამიშვილის III მ/რ",
+    photo: "Kopaliani.png"
+  },
+
 ];
